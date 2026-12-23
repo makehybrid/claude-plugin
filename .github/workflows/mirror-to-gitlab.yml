@@ -1,0 +1,43 @@
+# Keeps gitlab.com/makehybrid/claude-plugin an exact copy of this repository,
+# so the plugin installs from either:
+#
+#   /plugin marketplace add makehybrid/claude-plugin
+#   /plugin marketplace add https://gitlab.com/makehybrid/claude-plugin.git
+#
+# GitLab's own pull mirroring is a paid feature; this push is free. It needs
+# one secret, GITLAB_TOKEN: a GitLab access token with the write_repository
+# scope from an account that may push to that project's main branch. Because
+# this repository is the source, the push is forced: whatever is on GitLab's
+# main is replaced, so GitLab's "Protected branches" must allow force push on
+# main for that account.
+name: Mirror to GitLab
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mirror-to-gitlab
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Push main to gitlab.com/makehybrid/claude-plugin
+        env:
+          GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
+        run: |
+          if [ -z "$GITLAB_TOKEN" ]; then
+            echo "::error::The GITLAB_TOKEN secret is not set (Settings > Secrets and variables > Actions)."
+            exit 1
+          fi
+          git push --force "https://oauth2:${GITLAB_TOKEN}@gitlab.com/makehybrid/claude-plugin.git" HEAD:refs/heads/main
