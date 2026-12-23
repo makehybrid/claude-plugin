@@ -15,7 +15,7 @@ Pick one. Use the plugin or the connector, not both.
 /plugin install makehybrid@makehybrid
 ```
 
-Then type `/mcp` and sign in. From makehybrid.com itself: `/plugin marketplace add https://makehybrid.com/assets/claude/marketplace.json`.
+Then type `/mcp` and sign in. From GitLab: `/plugin marketplace add https://gitlab.com/makehybrid/claude-plugin.git`. From makehybrid.com itself: `/plugin marketplace add https://makehybrid.com/assets/claude/marketplace.json`.
 
 **Claude on the web, desktop or phone: the plugin file**
 
