@@ -16,9 +16,13 @@ booking pages and your CRM.
 In Claude Code:
 
 ```
-/plugin marketplace add https://makehybrid.com/assets/claude/marketplace.json
+/plugin marketplace add makehybrid/claude-plugin
 /plugin install makehybrid@makehybrid
 ```
+
+The marketplace is the public repository github.com/makehybrid/claude-plugin.
+Where GitHub is not reachable, add it from makehybrid.com itself instead:
+`/plugin marketplace add https://makehybrid.com/assets/claude/marketplace.json`.
 
 Then run `/mcp`, choose **makehybrid** and sign in. A MakeHybrid page opens: you
 choose which of your organizations it may act for, and it gets a key of its own,
