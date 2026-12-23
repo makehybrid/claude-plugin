@@ -1,0 +1,18 @@
+{
+  "name": "makehybrid",
+  "owner": {
+    "name": "MakeHybrid",
+    "email": "contact@makehybrid.com",
+    "url": "https://makehybrid.com"
+  },
+  "description": "MakeHybrid's plugin for Claude.",
+  "plugins": [
+    {
+      "name": "makehybrid",
+      "source": "./plugins/makehybrid",
+      "description": "Everything MakeHybrid does, from Claude: LinkedIn (posts, comments, messages, search, company pages), your shared inbox, WhatsApp, X, Slack, Discord, your work trackers and your project rooms.",
+      "category": "productivity",
+      "homepage": "https://makehybrid.com/claude"
+    }
+  ]
+}

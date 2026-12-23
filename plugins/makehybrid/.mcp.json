@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "makehybrid": {
+      "type": "http",
+      "url": "https://makehybrid.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "makehybrid",
+  "version": "1.0.0",
+  "description": "Everything MakeHybrid does, from Claude: LinkedIn (posts, comments, messages, search, company pages), your shared inbox, WhatsApp, X, Slack, Discord, your work trackers and your project rooms.",
+  "author": {
+    "name": "MakeHybrid",
+    "email": "contact@makehybrid.com",
+    "url": "https://makehybrid.com"
+  },
+  "homepage": "https://makehybrid.com/claude",
+  "privacyPolicyUrl": "https://makehybrid.com/privacy.html",
+  "license": "LicenseRef-Proprietary",
+  "keywords": [
+    "linkedin",
+    "inbox",
+    "whatsapp",
+    "x",
+    "slack",
+    "discord",
+    "asana",
+    "clickup",
+    "hubspot",
+    "jira",
+    "rooms",
+    "booking"
+  ]
+}
